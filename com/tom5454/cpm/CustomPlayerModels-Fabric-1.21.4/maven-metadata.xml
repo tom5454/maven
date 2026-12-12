@@ -2,9 +2,9 @@
 	<groupId>com.tom5454.cpm</groupId>
 	<artifactId>CustomPlayerModels-Fabric-1.21.4</artifactId>
 	<versioning>
-		<release>0.6.27a</release>
-		<latest>0.6.27a</latest>
-		<lastUpdated>20260705164437</lastUpdated>
+		<release>0.6.28a</release>
+		<latest>0.6.28a</latest>
+		<lastUpdated>20261211190842</lastUpdated>
 		<versions>
 			<version>0.6.19a</version>
 			<version>0.6.19b</version>
@@ -18,6 +18,7 @@
 			<version>0.6.25a</version>
 			<version>0.6.26a</version>
 			<version>0.6.27a</version>
+			<version>0.6.28a</version>
 		</versions>
 	</versioning>
 </metadata>

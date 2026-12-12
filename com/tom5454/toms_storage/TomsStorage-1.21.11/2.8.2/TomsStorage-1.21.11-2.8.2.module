@@ -1,0 +1,145 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.tom5454.toms_storage",
+    "module": "TomsStorage-1.21.11",
+    "version": "2.8.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "TomsStorage-1.21.11-2.8.2.jar",
+          "url": "TomsStorage-1.21.11-2.8.2.jar",
+          "size": 875511,
+          "sha512": "9ac0b98026e10b8cfb0aebfd34d16c1ca0e1a6945fab528e985e218e306bd4a91f88a7a71cccfafce5f0b46f1c5a8dc2a64c549a4f367eecce48d0492d11c42e",
+          "sha256": "a6794c42844a814f8bd21c30263e9555452dc77f06b6b337bbcdf75bbdf64caa",
+          "sha1": "64f22fcdf7d6e526bd34128fb06be02375abe9eb",
+          "md5": "7bb20af7c52e45b1e3950a192bb98b8d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "curse.maven",
+          "module": "jade-324717",
+          "version": {
+            "requires": "7313008"
+          }
+        },
+        {
+          "group": "me.shedaniel",
+          "module": "RoughlyEnoughItems-neoforge",
+          "version": {
+            "requires": "21.11.816"
+          }
+        },
+        {
+          "group": "me.shedaniel.cloth",
+          "module": "cloth-config-neoforge",
+          "version": {
+            "requires": "18.0.145"
+          }
+        },
+        {
+          "group": "dev.architectury",
+          "module": "architectury-neoforge",
+          "version": {
+            "requires": "16.1.4"
+          }
+        },
+        {
+          "group": "curse.maven",
+          "module": "polymorph-388800",
+          "version": {
+            "requires": "5995380"
+          }
+        },
+        {
+          "group": "curse.maven",
+          "module": "the-one-probe-245211",
+          "version": {
+            "requires": "5502323"
+          }
+        },
+        {
+          "group": "mezz.jei",
+          "module": "jei-1.21.11-neoforge",
+          "version": {
+            "requires": "27.3.0.14"
+          }
+        },
+        {
+          "group": "top.theillusivec4.curios",
+          "module": "curios-neoforge",
+          "version": {
+            "requires": "11.0.1+1.21.5"
+          }
+        },
+        {
+          "group": "dev.emi",
+          "module": "emi-neoforge",
+          "version": {
+            "requires": "1.1.7+1.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "TomsStorage-1.21.11-2.8.2.jar",
+          "url": "TomsStorage-1.21.11-2.8.2.jar",
+          "size": 875511,
+          "sha512": "9ac0b98026e10b8cfb0aebfd34d16c1ca0e1a6945fab528e985e218e306bd4a91f88a7a71cccfafce5f0b46f1c5a8dc2a64c549a4f367eecce48d0492d11c42e",
+          "sha256": "a6794c42844a814f8bd21c30263e9555452dc77f06b6b337bbcdf75bbdf64caa",
+          "sha1": "64f22fcdf7d6e526bd34128fb06be02375abe9eb",
+          "md5": "7bb20af7c52e45b1e3950a192bb98b8d"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "TomsStorage-1.21.11-2.8.2-sources.jar",
+          "url": "TomsStorage-1.21.11-2.8.2-sources.jar",
+          "size": 551847,
+          "sha512": "ae99b1796a0de40c695310822097a9b312439e7437d51afaf00965388eb4d49a71b7917498414dcb4a3838ebbfa4608df38fd4682d902343330854cf3de4fb59",
+          "sha256": "3bf4c7e796647ea25e01f18d8e94f5a22ff1a899d79fafa349c9e27ec075b7bd",
+          "sha1": "da8b9cff216ecc584622747532ef0d8cf438e275",
+          "md5": "44e7c700144c5aa858dd6d971fc36897"
+        }
+      ]
+    }
+  ]
+}

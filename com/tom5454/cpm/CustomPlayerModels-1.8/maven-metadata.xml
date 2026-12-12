@@ -2,9 +2,9 @@
 	<groupId>com.tom5454.cpm</groupId>
 	<artifactId>CustomPlayerModels-1.8</artifactId>
 	<versioning>
-		<release>0.6.27a</release>
-		<latest>0.6.27a</latest>
-		<lastUpdated>20260705164102</lastUpdated>
+		<release>0.6.28a</release>
+		<latest>0.6.28a</latest>
+		<lastUpdated>20261211185847</lastUpdated>
 		<versions>
 			<version>0.4.1</version>
 			<version>0.4.2a</version>
@@ -50,6 +50,7 @@
 			<version>0.6.25a</version>
 			<version>0.6.26a</version>
 			<version>0.6.27a</version>
+			<version>0.6.28a</version>
 		</versions>
 	</versioning>
 </metadata>

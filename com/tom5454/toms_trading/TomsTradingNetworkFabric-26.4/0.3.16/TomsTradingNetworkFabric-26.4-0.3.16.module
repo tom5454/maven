@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.tom5454.toms_trading",
+    "module": "TomsTradingNetworkFabric-26.4",
+    "version": "0.3.16",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "TomsTradingNetworkFabric-26.4-0.3.16.jar",
+          "url": "TomsTradingNetworkFabric-26.4-0.3.16.jar",
+          "size": 260870,
+          "sha512": "c5eccdafe18ce8d58431132e67e5236198a4bbcc3bb15a171cf279b8e9e6a75eb77039e57e5749d4332de2da22873e0b5430e97c27ce2c74a5d3ab46efdf47a4",
+          "sha256": "ae286492a2351e9a5dc5d4a0cc7e828fbd3b8ce73535728009325c8d50165aaa",
+          "sha1": "3b6d4db9e80670759cc5352478c00beb0748983d",
+          "md5": "6c67712a9e97febe9567af5e5b922591"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "maven.modrinth",
+          "module": "jade",
+          "version": {
+            "requires": "26.4.1+fabric"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "TomsTradingNetworkFabric-26.4-0.3.16.jar",
+          "url": "TomsTradingNetworkFabric-26.4-0.3.16.jar",
+          "size": 260870,
+          "sha512": "c5eccdafe18ce8d58431132e67e5236198a4bbcc3bb15a171cf279b8e9e6a75eb77039e57e5749d4332de2da22873e0b5430e97c27ce2c74a5d3ab46efdf47a4",
+          "sha256": "ae286492a2351e9a5dc5d4a0cc7e828fbd3b8ce73535728009325c8d50165aaa",
+          "sha1": "3b6d4db9e80670759cc5352478c00beb0748983d",
+          "md5": "6c67712a9e97febe9567af5e5b922591"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "TomsTradingNetworkFabric-26.4-0.3.16-sources.jar",
+          "url": "TomsTradingNetworkFabric-26.4-0.3.16-sources.jar",
+          "size": 191423,
+          "sha512": "87d09cc451817e8523986d96cf2ac2188e447db80dd3e4d2be288b90207b5766750cbe6f543da6884598390a231141cd7718de0d36aaf7be3c636e27ad0c8325",
+          "sha256": "9f1a12e28a68f8e45a7243f588e7f17e508732d216c0cec49bb557bb1f6c7a33",
+          "sha1": "3db2475d6f5b4d51d1a51df2896ae0913298518c",
+          "md5": "19b15f00250156a1d05dd5840774ed72"
+        }
+      ]
+    }
+  ]
+}

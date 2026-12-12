@@ -1,0 +1,152 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.tom5454.toms_storage",
+    "module": "TomsStorage-26.2",
+    "version": "2.11.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "TomsStorage-26.2-2.11.4.jar",
+          "url": "TomsStorage-26.2-2.11.4.jar",
+          "size": 883476,
+          "sha512": "02182a96028ee7803337da538e09f92bad1d0cf21073a017c49f3e80af7fa7f146243fd6a5ba764687c41eb7a99534b997f1dcbc67e8131a6f2b45467f1e25a5",
+          "sha256": "3cc6c0b8e28279acf9bb8f65eeac305a76e2cf7a8a4875ae8dfe7cd93dcda508",
+          "sha1": "e0938d8c8fcf52a9a24e55b93d8404417078bb4e",
+          "md5": "cb0d61022ba78b3815678a9071ad012c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.neoforged",
+          "module": "neoforge",
+          "version": {
+            "requires": "26.2.0.90"
+          }
+        },
+        {
+          "group": "curse.maven",
+          "module": "jade-324717",
+          "version": {
+            "requires": "8326243"
+          }
+        },
+        {
+          "group": "curse.maven",
+          "module": "the-one-probe-245211",
+          "version": {
+            "requires": "8887302"
+          }
+        },
+        {
+          "group": "me.shedaniel",
+          "module": "RoughlyEnoughItems-neoforge",
+          "version": {
+            "requires": "26.2.820"
+          }
+        },
+        {
+          "group": "me.shedaniel.cloth",
+          "module": "cloth-config-neoforge",
+          "version": {
+            "requires": "26.2.155"
+          }
+        },
+        {
+          "group": "dev.architectury",
+          "module": "architectury-neoforge",
+          "version": {
+            "requires": "21.1.12"
+          }
+        },
+        {
+          "group": "curse.maven",
+          "module": "polymorph-388800",
+          "version": {
+            "requires": "5995380"
+          }
+        },
+        {
+          "group": "mezz.jei",
+          "module": "jei-26.2-neoforge",
+          "version": {
+            "requires": "30.7.0.41"
+          }
+        },
+        {
+          "group": "top.theillusivec4.curios",
+          "module": "curios-neoforge",
+          "version": {
+            "requires": "16.0.0+26.2"
+          }
+        },
+        {
+          "group": "dev.emi",
+          "module": "emi-neoforge",
+          "version": {
+            "requires": "1.1.7+1.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "TomsStorage-26.2-2.11.4.jar",
+          "url": "TomsStorage-26.2-2.11.4.jar",
+          "size": 883476,
+          "sha512": "02182a96028ee7803337da538e09f92bad1d0cf21073a017c49f3e80af7fa7f146243fd6a5ba764687c41eb7a99534b997f1dcbc67e8131a6f2b45467f1e25a5",
+          "sha256": "3cc6c0b8e28279acf9bb8f65eeac305a76e2cf7a8a4875ae8dfe7cd93dcda508",
+          "sha1": "e0938d8c8fcf52a9a24e55b93d8404417078bb4e",
+          "md5": "cb0d61022ba78b3815678a9071ad012c"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "TomsStorage-26.2-2.11.4-sources.jar",
+          "url": "TomsStorage-26.2-2.11.4-sources.jar",
+          "size": 560380,
+          "sha512": "89b0eea6d77c7668114b63356f3ce5c72a653974e78099189dd5965286427fb40d5d0d919404b951725ef3d9da3809f1fbad29ee687dfae2da058e229db24ab8",
+          "sha256": "a9c62ebc3a51b31de94a441e2b0d162a59b01e96eef25eca363fda72cabc2b19",
+          "sha1": "9d13170a44355cdbd7d27b36a8b7b8b70ce8dd52",
+          "md5": "6d476f0d2fd22c7f355269c862c535d4"
+        }
+      ]
+    }
+  ]
+}
