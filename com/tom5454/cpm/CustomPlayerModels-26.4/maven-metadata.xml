@@ -2,12 +2,13 @@
 	<groupId>com.tom5454.cpm</groupId>
 	<artifactId>CustomPlayerModels-26.4</artifactId>
 	<versioning>
-		<release>0.6.28b</release>
-		<latest>0.6.28b</latest>
-		<lastUpdated>20261212015822</lastUpdated>
+		<release>0.6.28c</release>
+		<latest>0.6.28c</latest>
+		<lastUpdated>20261213161712</lastUpdated>
 		<versions>
 			<version>0.6.28a</version>
 			<version>0.6.28b</version>
+			<version>0.6.28c</version>
 		</versions>
 	</versioning>
 </metadata>
